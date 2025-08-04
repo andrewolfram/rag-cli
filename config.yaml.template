@@ -1,0 +1,33 @@
+#url of the running Llama instance
+llama_url: "http://localhost:11434/api/generate"
+#exact model type
+llama_model: "llama3.2"
+
+#milvus config
+milvus:
+  host: "localhost"
+  port: 19530
+  collection_name: "rag_docs"
+  overwrite: true
+  #has to match the dims of the embedding model!
+  dim: 384
+
+#model that generates the text embeddings
+#some examples
+#small model to get started with test data (dim: 384)
+embedding_model: "BAAI/bge-small-en-v1.5"
+#larger model fine-tunde for German specifically (dim: 768)
+#embedding_model: danielheinz/e5-base-sts-en-de
+#larger multi-lang model (dim: 1024 - supports flexible embeddings)
+#embedding_model: jinaai/jina-embeddings-v3
+
+#Chunking
+chunk_size: 1024
+chunk_overlap: 64
+
+#path to the content in Markdown! format
+docs_dir: "/path/to/content/md"
+#how many results to retrieve
+top_k: 5
+#filter results with score lower than
+cutoff_score: 0.2

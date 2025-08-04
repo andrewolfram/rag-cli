@@ -1,0 +1,15 @@
+requests 
+beautifulsoup4 
+llama-cpp-python 
+sentence-transformers
+llama-index 
+milvus
+pymilvus
+llama-index-vector-stores-milvus
+llama-index-embeddings-huggingface
+llama-index-embeddings-langchain 
+llama-index-llms-ollama
+langchain
+langchain-community
+html2text
+einops
